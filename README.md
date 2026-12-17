@@ -20,7 +20,7 @@
 <a id="news"></a>
 
 ## 🔥 News
-
+- **[2026.12.17]** 🎉 Our paper has been accepted by **ICLR 2027**!
 - **[2026.10.24]** Our paper is now available on [arXiv](https://arxiv.org/abs/2610.33546).
 - **[2026.10.10]** Inference and evaluation code is available for R2R-CE and English RxR-CE.
 
